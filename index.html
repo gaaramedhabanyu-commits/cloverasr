@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>cloverasr — Website, Game Custom &amp; Katalog Game</title>
+  <meta name="description" content="Studio independen cloverasr untuk pembuatan website, game custom, dan game digital. Kontak langsung lewat Instagram @cloverasr." />
+
+  <!-- Tipografi: Bricolage Grotesque & Hanken Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Grain halus (SVG noise) -->
+  <svg class="grain-overlay" aria-hidden="true">
+    <filter id="noiseFilter">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch" />
+    </filter>
+    <rect width="100%" height="100%" filter="url(#noiseFilter)" />
+  </svg>
+
+  <header class="navbar">
+    <a href="#top" class="brand" aria-label="cloverasr beranda">
+      <!-- Logo mark daun semanggi 4 bentuk geometris -->
+      <svg class="logo-mark" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true">
+        <circle cx="13" cy="13" r="8" />
+        <circle cx="27" cy="13" r="8" />
+        <circle cx="13" cy="27" r="8" />
+        <circle cx="27" cy="27" r="8" />
+      </svg>
+      <span>cloverasr</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Navigasi utama">
+      <a href="#layanan">Layanan</a>
+      <a href="#harga">Harga</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://instagram.com/cloverasr" target="_blank" rel="noopener noreferrer" class="nav-cta">@cloverasr</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- 1. HERO (watermark semanggi besar hanya di sini) -->
+    <section class="hero">
+      <svg class="hero-clover" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+        <path d="M60 54 C42 20, 12 20, 26 52 C12 60, 20 88, 54 66" stroke="currentColor" stroke-width="0.7" />
+        <path d="M66 60 C100 42, 100 12, 68 26 C60 12, 32 20, 54 54" stroke="currentColor" stroke-width="0.7" />
+        <path d="M60 66 C78 100, 108 100, 94 68 C108 60, 100 32, 66 54" stroke="currentColor" stroke-width="0.7" />
+        <path d="M54 60 C20 78, 20 108, 52 94 C60 108, 88 100, 66 66" stroke="currentColor" stroke-width="0.7" />
+      </svg>
+
+      <!--
+        Alternatif headline 1:
+        "Website siap pakai, prototipe game jalan, katalog tanpa drama."
+        Alternatif headline 2:
+        "Halaman jualan yang jelas, build game yang bisa dimainkan."
+      -->
+      <h1 class="hero-title" data-parallax="24">
+        Website yang siap terima order, <em>game yang bisa dimainkan.</em>
+      </h1>
+
+      <div class="hero-bottom reveal">
+        <p class="hero-sub">
+          Cloverasr mengerjakan website statis, game custom, dan penyaluran game digital. Setiap proyek diserahkan dalam bentuk file atau build yang bisa langsung dicek.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="https://instagram.com/cloverasr" target="_blank" rel="noopener noreferrer" class="btn-primary">
+            DM @cloverasr di Instagram
+            <span class="btn-arrow" aria-hidden="true">&nearr;</span>
+          </a>
+          <p class="honesty-note">Studio kecil, dikerjakan langsung, balasan DM maksimal 12 jam.</p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="hairline" />
+
+    <!-- 2. MANIFESTO -->
+    <section class="manifesto">
+      <h2 class="manifesto-side reveal">Prinsip</h2>
+      <div class="manifesto-body reveal">
+        <p>
+          Kami tidak memakai paket agensi berlapis atau presentasi puluhan slide. Satu orang yang membahas brief adalah orang yang sama yang menulis kode dan menguji build.
+        </p>
+        <p>
+          Kalau sebuah ide belum masuk akal secara waktu atau biaya, kami bilang di awal sebelum DP masuk.
+        </p>
+      </div>
+    </section>
+
+    <hr class="hairline" />
+
+    <!-- 3. LAYANAN -->
+    <section id="layanan" class="services">
+      <h2 class="services-heading reveal">Layanan</h2>
+
+      <!-- 01 -->
+      <article class="service-row reveal">
+        <div class="service-lead">
+          <span class="giant-num giant-num--01" aria-hidden="true">01</span>
+          <div class="service-copy">
+            <h3>Pembuatan Website</h3>
+            <p>
+              Halaman profil usaha, katalog menu/produk, atau portofolio satu halaman yang tidak pecah di layar 360px. Diserahkan dalam paket HTML, CSS, dan JS siap unggah.
+            </p>
+            <a href="https://instagram.com/cloverasr" target="_blank" rel="noopener noreferrer" class="text-cta">
+              DM untuk tanya website &rarr;
+            </a>
+          </div>
+        </div>
+
+        <dl class="deliverables">
+          <div class="deliverable-row">
+            <dt>Yang diserahkan</dt>
+            <dd>Source code siap host + panduan unggah</dd>
+          </div>
+          <div class="deliverable-row">
+            <dt>Revisi</dt>
+            <dd>2x revisi tata letak &amp; teks</dd>
+          </div>
+          <div class="deliverable-row">
+            <dt>Estimasi</dt>
+            <dd>3–5 hari kerja</dd>
+          </div>
+          <div class="deliverable-row">
+            <dt>Mulai dari</dt>
+            <dd class="price-tag">Rp 150.000</dd>
+          </div>
+        </dl>
+      </article>
+
+      <hr class="hairline hairline--subtle" />
+
+      <!-- 02 -->
+      <article class="service-row service-row--flip reveal">
+        <div class="service-lead">
+          <span class="giant-num giant-num--02" aria-hidden="true">02</span>
+          <div class="service-copy">
+            <h3>Pembuatan Game Custom</h3>
+            <p>
+              Prototipe mekanik, mini-game browser, atau skrip alur untuk komunitas dan indie dev. Fokus ke kontrol yang responsif dan build yang bisa dites bertahap.
+            </p>
+            <a href="https://instagram.com/cloverasr" target="_blank" rel="noopener noreferrer" class="text-cta">
+              DM untuk bahas game custom &rarr;
+            </a>
+          </div>
+        </div>
+
+        <dl class="deliverables">
+          <div class="deliverable-row">
+            <dt>Yang diserahkan</dt>
+            <dd>Build uji coba + skrip/aset sesuai scope</dd>
+          </div>
+          <div class="deliverable-row">
+            <dt>Revisi</dt>
+            <dd>2x putaran penyesuaian mekanik</dd>
+          </div>
+          <div class="deliverable-row">
+            <dt>Estimasi</dt>
+            <dd>5–10 hari kerja</dd>
+          </div>
+          <div class="deliverable-row">
+            <dt>Mulai dari</dt>
+            <dd class="price-tag">Rp 350.000</dd>
+          </div>
+        </dl>
+      </article>
+
+      <hr class="hairline hairline--subtle" />
+
+      <!-- 03 -->
+      <article class="service-row reveal">
+        <div class="service-lead">
+          <span class="giant-num giant-num--03" aria-hidden="true">03</span>
+          <div class="service-copy">
+            <h3>Jual Game Digital</h3>
+            <p>
+              Penyaluran judul game digital dengan catatan kompatibilitas yang jelas sebelum bayar. Cocok untuk yang mau langsung main tanpa muter mencari sumber.
+            </p>
+            <a href="https://instagram.com/cloverasr" target="_blank" rel="noopener noreferrer" class="text-cta">
+              DM untuk cek stok game &rarr;
+            </a>
+          </div>
+        </div>
+
+        <dl class="deliverables">
+          <div class="deliverable-row">
+            <dt>Yang diserahkan</dt>
+            <dd>Akses file/akun sesuai listing + langkah awal</dd>
+          </div>
+          <div class="deliverable-row">
+            <dt>Cek stok</dt>
+            <dd>Konfirmasi ketersediaan via DM</dd>
+          </div>
+          <div class="deliverable-row">
+            <dt>Estimasi</dt>
+            <dd>15–60 menit setelah bayar</dd>
+          </div>
+          <div class="deliverable-row">
+            <dt>Mulai dari</dt>
+            <dd class="price-tag">Rp 25.000</dd>
+          </div>
+        </dl>
+      </article>
+    </section>
+
+    <hr class="hairline" />
+
+    <!-- 4. DAFTAR HARGA RINGKAS -->
+    <section id="harga" class="price-section">
+      <h2 class="vertical-label reveal" aria-label="Daftar Harga">HARGA</h2>
+
+      <div class="price-table-wrap reveal">
+        <table class="price-table">
+          <thead>
+            <tr>
+              <th>Layanan</th>
+              <th>Isi Paket Awal</th>
+              <th>Estimasi</th>
+              <th>Mulai Dari</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Website</td>
+              <td>1 halaman responsif, aset dari kamu, file siap unggah</td>
+              <td>3–5 hari kerja</td>
+              <td class="price-tag">Rp 150.000</td>
+            </tr>
+            <tr>
+              <td>Game Custom</td>
+              <td>Prototipe 1 loop inti + build uji coba</td>
+              <td>5–10 hari kerja</td>
+              <td class="price-tag">Rp 350.000</td>
+            </tr>
+            <tr>
+              <td>Game Digital</td>
+              <td>1 judul sesuai stok aktif + catatan pemasangan</td>
+              <td>15–60 menit</td>
+              <td class="price-tag">Rp 25.000</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <hr class="hairline" />
+
+    <!-- 5. CARA PESAN -->
+    <section class="order-section">
+      <h2 class="order-heading reveal">Cara pesan</h2>
+
+      <ol class="order-steps">
+        <li class="order-step reveal">
+          <span class="step-tag">01</span>
+          <div>
+            <h3>DM dengan kata kunci</h3>
+            <p>
+              Kirim pesan ke <strong>@cloverasr</strong> diawali <code>WEB</code>, <code>GAME</code>, atau <code>STOK</code>. Tulis: jenis usaha atau judul, referensi, deadline.
+            </p>
+          </div>
+        </li>
+        <li class="order-step reveal">
+          <span class="step-tag">02</span>
+          <div>
+            <h3>Bahas kebutuhan dan harga</h3>
+            <p>
+              Kami cocokkan ruang lingkup, jumlah revisi, estimasi hari, dan total biaya. Tidak ada biaya tambahan diam-diam di tengah jalan.
+            </p>
+          </div>
+        </li>
+        <li class="order-step reveal">
+          <span class="step-tag">03</span>
+          <div>
+            <h3>DP lalu pengerjaan</h3>
+            <p>
+              Setelah DP masuk, antrean dibuka dan progres dikirim sesuai tahap. Pelunasan dilakukan sebelum serah terima final.
+            </p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <hr class="hairline" />
+
+    <!-- 6. FAQ -->
+    <section id="faq" class="faq-section">
+      <h2 class="faq-heading reveal">FAQ</h2>
+
+      <div class="faq-list">
+        <details class="faq-item reveal">
+          <summary>Revisi berapa kali?</summary>
+          <div class="faq-panel">
+            <p>2 kali revisi minor setelah draft awal (teks, warna, jarak, atau tuning kecil). Perubahan arah total dihitung sebagai scope baru.</p>
+          </div>
+        </details>
+
+        <details class="faq-item reveal">
+          <summary>Bagaimana cara bayar dan DP?</summary>
+          <div class="faq-panel">
+            <p>DP 50% untuk mengunci jadwal proyek web atau game custom, pelunasan 50% saat preview final disetujui. Untuk game digital, pembayaran penuh di awal sebelum akses dikirim.</p>
+          </div>
+        </details>
+
+        <details class="faq-item reveal">
+          <summary>Apakah sudah termasuk domain dan hosting?</summary>
+          <div class="faq-panel">
+            <p>Belum termasuk. Kamu tetap pegang kendali akun sendiri, dan kami bantu arahkan cara pasang gratis (seperti GitHub Pages) atau domain berbayar.</p>
+          </div>
+        </details>
+
+        <details class="faq-item reveal">
+          <summary>Bagaimana garansi game digital?</summary>
+          <div class="faq-panel">
+            <p>Bantuan ganti file atau panduan ulang jika paket gagal diunduh/diekstrak saat pertama kali diterima, selama bukti rekaman layar dikirim di hari yang sama.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <hr class="hairline" />
+
+    <!-- 7. CTA PENUTUP -->
+    <section class="closing reveal">
+      <h2>Siap mulai dari DM?</h2>
+      <p>
+        Kirim detail singkat ke Instagram. Kalau cocok, kita lanjut; kalau tidak, tidak ada paksaan.
+      </p>
+      <a href="https://instagram.com/cloverasr" target="_blank" rel="noopener noreferrer" class="btn-primary">
+        Buka instagram.com/cloverasr
+        <span class="btn-arrow" aria-hidden="true">&nearr;</span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <svg class="logo-mark logo-mark--small" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true">
+        <circle cx="13" cy="13" r="8" />
+        <circle cx="27" cy="13" r="8" />
+        <circle cx="13" cy="27" r="8" />
+        <circle cx="27" cy="27" r="8" />
+      </svg>
+      <span>cloverasr</span>
+    </div>
+    <a href="https://instagram.com/cloverasr" target="_blank" rel="noopener noreferrer">instagram.com/cloverasr</a>
+  </footer>
+
+  <!-- Bar CTA tetap di bawah layar HP, muncul setelah melewati hero -->
+  <div class="sticky-mobile-cta" id="stickyMobileCta" aria-hidden="true">
+    <a href="https://instagram.com/cloverasr" target="_blank" rel="noopener noreferrer" class="btn-primary btn-primary--full">
+      DM @cloverasr
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
